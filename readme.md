@@ -87,7 +87,3 @@ src/
 CMakeLists.txt
 makefile           shortcuts for build and run
 ```
-
-## License
-
-No license file is included yet.
